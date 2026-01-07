@@ -71,9 +71,9 @@
 <body>
     <form action="" class="temp">
         <label for="">Product</label>
-        <input type="text" class="product">
+        <input type="text" class="product" placeholder="Enter Item">
         <label for="">Quantity</label>
-        <input type="text" class="qty">
+        <input type="text" class="qty" placeholder="Enter Num of qty">
         <button>ADD</button>
     </form>
     <ul class="temp listContainer">
@@ -85,7 +85,7 @@
         let qty=document.querySelector('.qty');
         let container=document.querySelector('ul')
         form.addEventListener('submit',(e)=>{
-            e.preventDefault
+            e.preventDefault()
             let li=document.createElement('li');
             li.textContent=`${product.value} - ${qty.value}kg`;
             container.appendChild(li)
